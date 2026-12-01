@@ -12,3 +12,6 @@ link: https://public.tableau.com/app/profile/paul.griffiths/viz/MakeoverMonday20
 link_text: View on Tableau Public
 ---
 I need to write something about this.
+#MakeoverMonday 2024 wk3: Resolutions
+
+Inspiration: <a href="https://public.tableau.com/app/profile/brian.moore7221/">Brian Moore</a>
