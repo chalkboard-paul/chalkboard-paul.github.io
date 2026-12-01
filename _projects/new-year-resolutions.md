@@ -2,7 +2,7 @@
 title: New Year Resolutions
 category: Tableau
 tags: [MakeoverMonday]
-project_date: 204-07-18
+project_date: 2024-07-18
 thumbnail: /assets/images/Resolutions.png
 wide: true
 tableau: MakeoverMonday2024wk3Resolutions/Resolutions
