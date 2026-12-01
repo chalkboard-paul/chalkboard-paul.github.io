@@ -1,7 +1,7 @@
 ---
 title: New Year Resolutions
 category: Tableau
-tags: [Makeovermonday]
+tags: [MakeoverMonday]
 project_date: 204-07-18
 thumbnail: /assets/images/Resolutions.png
 wide: true
