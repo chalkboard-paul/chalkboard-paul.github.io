@@ -1,8 +1,9 @@
 ---
-title: Example real-world project
+title: Thames mural
 category: Other
-tags: [Business]
-thumbnail: /assets/images/placeholder.svg
+tags: [IRL]
+project_date: 2026-12-14
+thumbnail: /assets/images/Thames_main.jpg
 ---
 This project has no `project_date`, so it shows no date and sorts to the end.
 
