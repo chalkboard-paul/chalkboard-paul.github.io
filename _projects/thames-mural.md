@@ -5,7 +5,11 @@ tags: [IRL]
 project_date: 2026-12-14
 thumbnail: /assets/images/Thames_main.jpg
 ---
-This project has no `project_date`, so it shows no date and sorts to the end.
+<p>This was a fun decoration to my office space. I had a long, blank wall that I didn't want too much on it. A lot of colleagues have maps behind them on work Teams calls so I opted for similar by painting the Thames.</p>
 
-Write up the project here in Markdown: the problem, what you did, and the result.
-Because there is no `link` field, the thumbnail on the Portfolio page opens this page.
+<figure>
+  <img src="/assets/images/Thames_bees.jpg" alt="Brentford's stadium location">
+  <figcaption>Brentford's stadium location</figcaption>
+</figure>
+
+<p>I didn't want to add many markers, but I have the BT Tower, Brentford's stadium, and a pin for my house - I'll have to add a photo of that later.</p>
