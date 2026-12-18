@@ -214,3 +214,10 @@ main.wrap { padding-top: 40px; padding-bottom: 80px; }
   .banner { height: 150px; }
   .banner-title h1, .project-title { font-size: 1.8rem; }
 }
+
+/* Project pages images */
+.photo-size img {
+  width: 600px;
+  max-width: 100%;
+  height: auto;
+}
