@@ -5,7 +5,7 @@ tags: [IRL]
 project_date: 2026-12-14
 thumbnail: /assets/images/Thames_main.jpg
 ---
-<p>This was a fun decoration to my office space. I had a long, blank wall that I didn't want too much on it. A lot of colleagues have maps behind them on work Teams calls so I opted for similar by painting the Thames.</p>
+<p>This was a fun decoration to my office space. I had a long, blank wall that I didn't want too much on. Inspired by people with maps behind them on work Teams calls, I chose to paint the Thames.</p>
 
 <figure class="photo-size">
   <img src="/assets/images/Thames_bees.jpg" alt="Brentford's stadium location">
