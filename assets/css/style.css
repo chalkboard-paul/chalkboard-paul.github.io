@@ -223,7 +223,13 @@ main.wrap { padding-top: 40px; padding-bottom: 80px; }
 }
 
 /* About Profile image */
-.profile-pic img {
+.prose .profile-pic {
+  margin: 0 0 1.5rem 0;
+}
+
+.prose .profile-pic img {
+  display: block;
+  margin: 0;
   width: 150px;
   max-width: 50%;
   height: auto;
